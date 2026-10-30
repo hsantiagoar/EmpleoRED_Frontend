@@ -1,0 +1,9 @@
+{
+  "name": "empleoRED-Fronted",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix empleored run dev",
+    "build": "npm --prefix empleored run build",
+    "install-all": "npm --prefix empleored install"
+  }
+}
